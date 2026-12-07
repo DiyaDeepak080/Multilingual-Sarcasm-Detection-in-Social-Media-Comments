@@ -1,5 +1,3 @@
-# Multilingual-Sarcasm-Detection-in-Social-Media-Comments
-
 # Multilingual Sarcasm Detection in Social Media Comments
 
 This project focuses on detecting sarcasm in social media comments using machine learning, deep learning, and transformer-based models. The study primarily targets Malayalam language comments collected from platforms such as YouTube and Reddit.
